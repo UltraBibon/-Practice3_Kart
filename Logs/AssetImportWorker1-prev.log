@@ -1,0 +1,1315 @@
+Using pre-set license
+Built from '6000.0/staging' branch; Version is '6000.0.48f1 (170d2541580d) revision 1510693'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'ru' Physical Memory: 16291 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.0.48f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+D:/arpj/karting
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+51385
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+Successfully changed project path to: D:/arpj/karting
+D:/arpj/karting
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [14556]  Target information:
+
+Player connection [14556]  * "[IP] 10.112.15.6 [Port] 0 [Flags] 2 [Guid] 3259613465 [EditorId] 3259613465 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-9I4GV0U) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [14556]  * "[IP] 10.33.0.2 [Port] 0 [Flags] 2 [Guid] 3259613465 [EditorId] 3259613465 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-9I4GV0U) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [14556] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [14556] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 95.82 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.48f1 (170d2541580d)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.48f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/arpj/karting/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1660 (ID=0x2184)
+    Vendor:   NVIDIA
+    VRAM:     5966 MB
+    Driver:   32.0.15.8115
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.48f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.48f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.48f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56824
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.48f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.48f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.48f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.541916 seconds.
+- Loaded All Assemblies, in 11.206 seconds
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 287 ms
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.664 seconds
+Domain Reload Profiling: 11845ms
+	BeginReloadAssembly (8434ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (444ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (610ms)
+	LoadAllAssembliesAndSetupDomain (1680ms)
+		LoadAssemblies (8429ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (1658ms)
+			TypeCache.Refresh (1656ms)
+				TypeCache.ScanAssembly (1368ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (664ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (618ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (379ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (54ms)
+			ProcessInitializeOnLoadAttributes (110ms)
+			ProcessInitializeOnLoadMethodAttributes (70ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in 11.535 seconds
+Refreshing native plugins compatible for Editor in 12.96 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.346 seconds
+Domain Reload Profiling: 12856ms
+	BeginReloadAssembly (3204ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (10ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (62ms)
+	LoadAllAssembliesAndSetupDomain (8193ms)
+		LoadAssemblies (10766ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (535ms)
+			TypeCache.Refresh (479ms)
+				TypeCache.ScanAssembly (462ms)
+			BuildScriptInfoCaches (43ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1347ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (582ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (18ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (130ms)
+			ProcessInitializeOnLoadAttributes (351ms)
+			ProcessInitializeOnLoadMethodAttributes (51ms)
+			AfterProcessingInitializeOnLoad (27ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 2.29 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 198 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6108 unused Assets / (6.5 MB). Loaded Objects now: 6760.
+Memory consumption went from 160.1 MB to 153.6 MB.
+Total: 9.654700 ms (FindLiveObjects: 0.659300 ms CreateObjectMapping: 0.910700 ms MarkObjects: 4.650800 ms  DeleteObjects: 3.432900 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 759.423181 seconds.
+  path: Assets/KartContrtollerInputSystem.inputactions
+  artifactKey: Guid(97841d5fd0bbf3840aec95f9476e59db) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/KartContrtollerInputSystem.inputactions using Guid(97841d5fd0bbf3840aec95f9476e59db) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '72ba1aa5c3ba795aee10c179fba22521') in 0.0265433 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.25 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 32 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6098 unused Assets / (6.5 MB). Loaded Objects now: 6764.
+Memory consumption went from 134.5 MB to 128.0 MB.
+Total: 8.654300 ms (FindLiveObjects: 0.638300 ms CreateObjectMapping: 0.881100 ms MarkObjects: 4.191900 ms  DeleteObjects: 2.942300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.924 seconds
+Refreshing native plugins compatible for Editor in 2.50 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.778 seconds
+Domain Reload Profiling: 1680ms
+	BeginReloadAssembly (272ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (48ms)
+	RebuildCommonClasses (37ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (51ms)
+	LoadAllAssembliesAndSetupDomain (529ms)
+		LoadAssemblies (485ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (191ms)
+			TypeCache.Refresh (12ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (166ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (778ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (561ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (132ms)
+			ProcessInitializeOnLoadAttributes (326ms)
+			ProcessInitializeOnLoadMethodAttributes (53ms)
+			AfterProcessingInitializeOnLoad (27ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Refreshing native plugins compatible for Editor in 2.28 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 42 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6104 unused Assets / (6.7 MB). Loaded Objects now: 6781.
+Memory consumption went from 148.7 MB to 142.0 MB.
+Total: 9.571700 ms (FindLiveObjects: 0.694500 ms CreateObjectMapping: 1.237100 ms MarkObjects: 3.986200 ms  DeleteObjects: 3.653100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 45.874964 seconds.
+  path: Assets/Scripts/!Kart/KartController.cs
+  artifactKey: Guid(455cf6dd1be3c544889f44069dc6e645) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/!Kart/KartController.cs using Guid(455cf6dd1be3c544889f44069dc6e645) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a06bce191ce54cd9c9828ce60c31ed72') in 0.0086044 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.22 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6097 unused Assets / (6.7 MB). Loaded Objects now: 6781.
+Memory consumption went from 147.0 MB to 140.3 MB.
+Total: 9.062700 ms (FindLiveObjects: 0.669400 ms CreateObjectMapping: 1.046900 ms MarkObjects: 3.823400 ms  DeleteObjects: 3.521800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 3.833180 seconds.
+  path: Assets/Scripts/!Kart/KartController.cs
+  artifactKey: Guid(455cf6dd1be3c544889f44069dc6e645) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/!Kart/KartController.cs using Guid(455cf6dd1be3c544889f44069dc6e645) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3a04585b69e3c70b8f0a82b4b4f59261') in 0.0037321 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 3.19 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6097 unused Assets / (6.5 MB). Loaded Objects now: 6781.
+Memory consumption went from 147.0 MB to 140.5 MB.
+Total: 10.221600 ms (FindLiveObjects: 0.884900 ms CreateObjectMapping: 1.379200 ms MarkObjects: 4.228000 ms  DeleteObjects: 3.728500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.744391 seconds.
+  path: Assets/Scripts/!Kart/KartController.cs
+  artifactKey: Guid(455cf6dd1be3c544889f44069dc6e645) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/!Kart/KartController.cs using Guid(455cf6dd1be3c544889f44069dc6e645) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e836999cc03e918bc102ae649b84631b') in 0.0027778 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.879 seconds
+Refreshing native plugins compatible for Editor in 2.27 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.825 seconds
+Domain Reload Profiling: 1682ms
+	BeginReloadAssembly (260ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (52ms)
+	RebuildCommonClasses (40ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (51ms)
+	LoadAllAssembliesAndSetupDomain (492ms)
+		LoadAssemblies (456ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (176ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (150ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (825ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (607ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (131ms)
+			ProcessInitializeOnLoadAttributes (352ms)
+			ProcessInitializeOnLoadMethodAttributes (72ms)
+			AfterProcessingInitializeOnLoad (30ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 2.35 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6104 unused Assets / (7.2 MB). Loaded Objects now: 6784.
+Memory consumption went from 146.7 MB to 139.5 MB.
+Total: 11.431300 ms (FindLiveObjects: 0.835000 ms CreateObjectMapping: 1.394000 ms MarkObjects: 4.426900 ms  DeleteObjects: 4.773400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.22 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6097 unused Assets / (6.7 MB). Loaded Objects now: 6784.
+Memory consumption went from 146.9 MB to 140.3 MB.
+Total: 8.356200 ms (FindLiveObjects: 0.638600 ms CreateObjectMapping: 0.876300 ms MarkObjects: 3.538900 ms  DeleteObjects: 3.301700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.877 seconds
+Refreshing native plugins compatible for Editor in 2.21 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.769 seconds
+Domain Reload Profiling: 1622ms
+	BeginReloadAssembly (256ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (43ms)
+	RebuildCommonClasses (37ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (55ms)
+	LoadAllAssembliesAndSetupDomain (492ms)
+		LoadAssemblies (459ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (177ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (153ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (769ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (571ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (22ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (127ms)
+			ProcessInitializeOnLoadAttributes (334ms)
+			ProcessInitializeOnLoadMethodAttributes (55ms)
+			AfterProcessingInitializeOnLoad (27ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (14ms)
+Refreshing native plugins compatible for Editor in 2.94 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6104 unused Assets / (7.0 MB). Loaded Objects now: 6787.
+Memory consumption went from 146.8 MB to 139.8 MB.
+Total: 15.971600 ms (FindLiveObjects: 1.067300 ms CreateObjectMapping: 1.703200 ms MarkObjects: 7.860800 ms  DeleteObjects: 5.339200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.25 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6097 unused Assets / (6.5 MB). Loaded Objects now: 6787.
+Memory consumption went from 146.9 MB to 140.4 MB.
+Total: 8.773600 ms (FindLiveObjects: 0.717800 ms CreateObjectMapping: 0.981800 ms MarkObjects: 3.694100 ms  DeleteObjects: 3.379200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 20.258660 seconds.
+  path: Assets/Scripts/!Kart/KartController.cs
+  artifactKey: Guid(455cf6dd1be3c544889f44069dc6e645) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/!Kart/KartController.cs using Guid(455cf6dd1be3c544889f44069dc6e645) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '065b5bd20c6a4655eeb2caeaedd1818c') in 0.0141903 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.866 seconds
+Refreshing native plugins compatible for Editor in 2.14 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.694 seconds
+Domain Reload Profiling: 1535ms
+	BeginReloadAssembly (254ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (47ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (50ms)
+	LoadAllAssembliesAndSetupDomain (485ms)
+		LoadAssemblies (450ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (173ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (151ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (695ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (514ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (16ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (126ms)
+			ProcessInitializeOnLoadAttributes (294ms)
+			ProcessInitializeOnLoadMethodAttributes (48ms)
+			AfterProcessingInitializeOnLoad (26ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 2.16 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6104 unused Assets / (6.6 MB). Loaded Objects now: 6790.
+Memory consumption went from 148.7 MB to 142.2 MB.
+Total: 8.725900 ms (FindLiveObjects: 0.690900 ms CreateObjectMapping: 1.089600 ms MarkObjects: 3.906700 ms  DeleteObjects: 3.038100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.62 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6097 unused Assets / (6.4 MB). Loaded Objects now: 6790.
+Memory consumption went from 148.8 MB to 142.4 MB.
+Total: 8.708100 ms (FindLiveObjects: 0.751800 ms CreateObjectMapping: 1.075100 ms MarkObjects: 3.912100 ms  DeleteObjects: 2.968700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.938 seconds
+Refreshing native plugins compatible for Editor in 2.24 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.712 seconds
+Domain Reload Profiling: 1623ms
+	BeginReloadAssembly (272ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (51ms)
+	RebuildCommonClasses (45ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (63ms)
+	LoadAllAssembliesAndSetupDomain (509ms)
+		LoadAssemblies (466ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (186ms)
+			TypeCache.Refresh (11ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (160ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (712ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (529ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (16ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (126ms)
+			ProcessInitializeOnLoadAttributes (302ms)
+			ProcessInitializeOnLoadMethodAttributes (52ms)
+			AfterProcessingInitializeOnLoad (28ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 2.45 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6104 unused Assets / (6.5 MB). Loaded Objects now: 6793.
+Memory consumption went from 148.7 MB to 142.2 MB.
+Total: 8.729200 ms (FindLiveObjects: 0.672700 ms CreateObjectMapping: 0.922900 ms MarkObjects: 4.044200 ms  DeleteObjects: 3.088600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.22 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6097 unused Assets / (6.5 MB). Loaded Objects now: 6793.
+Memory consumption went from 148.9 MB to 142.3 MB.
+Total: 8.670700 ms (FindLiveObjects: 0.652300 ms CreateObjectMapping: 1.016600 ms MarkObjects: 3.774600 ms  DeleteObjects: 3.226600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.867 seconds
+Refreshing native plugins compatible for Editor in 2.14 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.698 seconds
+Domain Reload Profiling: 1542ms
+	BeginReloadAssembly (263ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (46ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (50ms)
+	LoadAllAssembliesAndSetupDomain (482ms)
+		LoadAssemblies (449ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (174ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (150ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (698ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (516ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (16ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (126ms)
+			ProcessInitializeOnLoadAttributes (295ms)
+			ProcessInitializeOnLoadMethodAttributes (48ms)
+			AfterProcessingInitializeOnLoad (28ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 2.26 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6104 unused Assets / (6.6 MB). Loaded Objects now: 6796.
+Memory consumption went from 148.7 MB to 142.1 MB.
+Total: 9.021200 ms (FindLiveObjects: 0.672000 ms CreateObjectMapping: 0.951600 ms MarkObjects: 4.125700 ms  DeleteObjects: 3.271000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.26 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6097 unused Assets / (6.6 MB). Loaded Objects now: 6796.
+Memory consumption went from 148.9 MB to 142.3 MB.
+Total: 10.229200 ms (FindLiveObjects: 0.772500 ms CreateObjectMapping: 1.133100 ms MarkObjects: 4.130900 ms  DeleteObjects: 4.192100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.878 seconds
+Refreshing native plugins compatible for Editor in 2.16 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.777 seconds
+Domain Reload Profiling: 1634ms
+	BeginReloadAssembly (254ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (40ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (50ms)
+	LoadAllAssembliesAndSetupDomain (500ms)
+		LoadAssemblies (455ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (188ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (159ms)
+			ResolveRequiredComponents (15ms)
+	FinalizeReload (777ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (563ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (19ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (145ms)
+			ProcessInitializeOnLoadAttributes (303ms)
+			ProcessInitializeOnLoadMethodAttributes (57ms)
+			AfterProcessingInitializeOnLoad (33ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (18ms)
+Refreshing native plugins compatible for Editor in 3.12 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6104 unused Assets / (5.8 MB). Loaded Objects now: 6799.
+Memory consumption went from 148.7 MB to 143.0 MB.
+Total: 11.811900 ms (FindLiveObjects: 0.793200 ms CreateObjectMapping: 1.238600 ms MarkObjects: 6.027100 ms  DeleteObjects: 3.752100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 84.154880 seconds.
+  path: Assets/Scripts/Group 9/BalisticCalculator.cs
+  artifactKey: Guid(9241de493790452181b9347d55f823c2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Group 9/BalisticCalculator.cs using Guid(9241de493790452181b9347d55f823c2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '722451b433ca41df577b6c6fa6cf6bdc') in 0.1996947 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Modular Go-kart 1/textures/Cylinder.002_gameasset_Normal.png
+  artifactKey: Guid(6f1bf6112abef3c4c96d4f2c5eabda4e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/Cylinder.002_gameasset_Normal.png using Guid(6f1bf6112abef3c4c96d4f2c5eabda4e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fceaa4af9002c19c9aabec501a5db5b5') in 0.0651286 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.2_gameasset_Normal.png
+  artifactKey: Guid(3e9ddbde78450ac4594c591d2b7642a2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.2_gameasset_Normal.png using Guid(3e9ddbde78450ac4594c591d2b7642a2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '16d2a6424e9e57ad264fcd0e7d9db424') in 0.0243652 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.4_gameasset_Normal.png
+  artifactKey: Guid(330207d908f57674eaec7e182a106597) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.4_gameasset_Normal.png using Guid(330207d908f57674eaec7e182a106597) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c834d684f3b8b1fc414f660a908d84e8') in 0.0915689 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.5_gameasset_BaseColor.png
+  artifactKey: Guid(c9544d097f3653c449c18257ad263c16) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.5_gameasset_BaseColor.png using Guid(c9544d097f3653c449c18257ad263c16) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '20e23fb6f8c5f1b6acbca48016b84778') in 0.0511257 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Settings/PC_RPAsset.asset
+  artifactKey: Guid(4b83569d67af61e458304325a23e5dfd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/PC_RPAsset.asset using Guid(4b83569d67af61e458304325a23e5dfd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5fd00556d4754dc558b14067447f044f') in 0.0627782 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Scripts/Drone/SimpleDroneController.cs
+  artifactKey: Guid(94c9ae96d969e664da75655a538c8240) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Drone/SimpleDroneController.cs using Guid(94c9ae96d969e664da75655a538c8240) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '225b35e12e7f8d7df9be66655a5e74ca') in 0.011972 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.2_gameasset.mat
+  artifactKey: Guid(af104b9cfaa451340a96b4d639990ce9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.2_gameasset.mat using Guid(af104b9cfaa451340a96b4d639990ce9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7c0f5b3f0de54c828f00497e8bd751d0') in 0.0545443 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.6_gameasset_BaseColor.png
+  artifactKey: Guid(613174985872105418a2c9ec84a6f9ba) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.6_gameasset_BaseColor.png using Guid(613174985872105418a2c9ec84a6f9ba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a1991c94de0e1669b3034ca90b994419') in 0.0260006 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/TutorialInfo/Scripts/Readme.cs
+  artifactKey: Guid(fcf7219bab7fe46a1ad266029b2fee19) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TutorialInfo/Scripts/Readme.cs using Guid(fcf7219bab7fe46a1ad266029b2fee19) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '98d3c0dce2f7621a94b0601d8b28124b') in 0.0102755 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.3_gameasset_Normal.png
+  artifactKey: Guid(6c01a7c6ad09153419d075ac72119cba) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.3_gameasset_Normal.png using Guid(6c01a7c6ad09153419d075ac72119cba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd97fb6e99f130b8aa7153dc8730459d5') in 0.0178379 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.0_gameasset.mat
+  artifactKey: Guid(7033442e75c8d934f82ff4f0d1a6fd6d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.0_gameasset.mat using Guid(7033442e75c8d934f82ff4f0d1a6fd6d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c595be70bc6880bceac392d5910eeb7e') in 0.03235 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Settings/Mobile_Renderer.asset
+  artifactKey: Guid(65bc7dbf4170f435aa868c779acfb082) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/Mobile_Renderer.asset using Guid(65bc7dbf4170f435aa868c779acfb082) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0269fc815dd9fc2c3e097b5087c9d55e') in 0.0675681 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.7_gameasset_Normal.png
+  artifactKey: Guid(a6b163a56f86bd74099fd53e15c277d0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.7_gameasset_Normal.png using Guid(a6b163a56f86bd74099fd53e15c277d0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4ecca74da10a07435cf1c6cbfff9ca7f') in 0.0247325 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.4_gameasset_BaseColor.png
+  artifactKey: Guid(222a636b649496249b8d6b37b37b0c23) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.4_gameasset_BaseColor.png using Guid(222a636b649496249b8d6b37b37b0c23) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c343b4492e40605c7279d6c514cddf37') in 0.0237792 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.11_gameasset_Normal.png
+  artifactKey: Guid(6edad4a06ebcf034c963e8c6298d2e9f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.11_gameasset_Normal.png using Guid(6edad4a06ebcf034c963e8c6298d2e9f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6f0e1bf43ced77e55ce3b019d0a92e7d') in 0.0250434 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Modular Go-kart 1/textures/Steering_Wheel_Sport_Car_blinn1_0_gameasset_Normal.png
+  artifactKey: Guid(17bf3bbce658f7d42a145239781a551b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/Steering_Wheel_Sport_Car_blinn1_0_gameasset_Normal.png using Guid(17bf3bbce658f7d42a145239781a551b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f2bb1aabb53ef847523308b1dc194b91') in 0.0240512 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.4_gameasset_BaseColor.png
+  artifactKey: Guid(bb93e8c00f28110448b18c57a82592d2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.4_gameasset_BaseColor.png using Guid(bb93e8c00f28110448b18c57a82592d2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '16c4eae29982e6be62590e7a73760b0f') in 0.0762513 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Scripts/FlightController.cs
+  artifactKey: Guid(7c6138cdd42147b8bf60da48fc7ac6c2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/FlightController.cs using Guid(7c6138cdd42147b8bf60da48fc7ac6c2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0ff2282509ce30a8015f8c303596b8d8') in 0.0103268 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.1_gameasset_BaseColor.png
+  artifactKey: Guid(f4ff2ea9f67761c4189c4b6f702aec9e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.1_gameasset_BaseColor.png using Guid(f4ff2ea9f67761c4189c4b6f702aec9e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '23370f61b4a68594c30e2802dece5370') in 0.0183571 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.1_gameasset_Normal.png
+  artifactKey: Guid(62b8c239db490cf4691edf0a0ba47fdc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.1_gameasset_Normal.png using Guid(62b8c239db490cf4691edf0a0ba47fdc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '982eabfb6c24ace7f6bc7a343989220f') in 0.0189748 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Scripts/GliderLesson/EngineAirplane.cs
+  artifactKey: Guid(3034522b8bbe44ba8553a587eb8e76f8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/GliderLesson/EngineAirplane.cs using Guid(3034522b8bbe44ba8553a587eb8e76f8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2373d89b2fb4a77020294eaa4b7a1a80') in 0.0133498 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.6_gameasset_BaseColor.png
+  artifactKey: Guid(5b1bf1e3ba241904cad45030d7277556) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.6_gameasset_BaseColor.png using Guid(5b1bf1e3ba241904cad45030d7277556) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5844ea831543a9c850584ebca45b676e') in 0.0233915 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Scripts/Group 9/FPSCameraController.cs
+  artifactKey: Guid(e487bec9a53de054682c3eeab4c5edff) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Group 9/FPSCameraController.cs using Guid(e487bec9a53de054682c3eeab4c5edff) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0cf6397e4a02278db883037ab1d9d6bf') in 0.013182 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Modular Go-kart 1/textures/wheel.mat
+  artifactKey: Guid(0160d331e0e6bd9409e0e13f3fea6b44) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/wheel.mat using Guid(0160d331e0e6bd9409e0e13f3fea6b44) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6000ddeae43c8f0c78a79c969a20d5f5') in 0.0240919 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Settings/DefaultVolumeProfile.asset
+  artifactKey: Guid(ab09877e2e707104187f6f83e2f62510) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/DefaultVolumeProfile.asset using Guid(ab09877e2e707104187f6f83e2f62510) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7b4d1669b3dff57a6cd7db8075bc45d8') in 0.0122115 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Scripts/!Kart/KartController.cs
+  artifactKey: Guid(455cf6dd1be3c544889f44069dc6e645) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/!Kart/KartController.cs using Guid(455cf6dd1be3c544889f44069dc6e645) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '57f5d05d825201d147005a3b7c7e04a2') in 0.0104599 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.3_gameasset_Normal.png
+  artifactKey: Guid(e5259ffc037e86a4e861363c6357cd88) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.3_gameasset_Normal.png using Guid(e5259ffc037e86a4e861363c6357cd88) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9c707ec8c73ea1200bd8d3a0a1ce6e00') in 0.021047 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.2_gameasset_Normal.png
+  artifactKey: Guid(251799b5e357b5043b525082480d1a76) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.2_gameasset_Normal.png using Guid(251799b5e357b5043b525082480d1a76) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '719761f32fa03a0aca9d3aa2cbd2e39d') in 0.0186497 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.0_gameasset_Normal.png
+  artifactKey: Guid(800d23eea6287984593fcf539b124e2b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.0_gameasset_Normal.png using Guid(800d23eea6287984593fcf539b124e2b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'aff5740c6f48c7f0c48a79b4ca19d8ec') in 0.0173502 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Scripts/Group 9/ForceVisualizers.cs
+  artifactKey: Guid(1b1c2a043225e164e8c099c6deeba66a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Group 9/ForceVisualizers.cs using Guid(1b1c2a043225e164e8c099c6deeba66a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b36d97ee8979a0372e35986462a81b43') in 0.0148847 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Scripts/GliderLesson/Glider.cs
+  artifactKey: Guid(15c9bdbf89bc40879a48b7a08250e304) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/GliderLesson/Glider.cs using Guid(15c9bdbf89bc40879a48b7a08250e304) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c044be27606d3acd51e5ae716d837013') in 0.0139234 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Scripts/Physics/ForceVisuliizers.cs
+  artifactKey: Guid(d3510223cfc29d84e9efe2874af882e3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Physics/ForceVisuliizers.cs using Guid(d3510223cfc29d84e9efe2874af882e3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '50b0d1a6026bbc11b7e9510b4cffde51') in 0.0102926 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.9_gameasset_BaseColor.png
+  artifactKey: Guid(b3cd765e5be526a4490b86d07761617b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.9_gameasset_BaseColor.png using Guid(b3cd765e5be526a4490b86d07761617b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '718b095aa780f3206077e605dc063e79') in 0.0237336 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.7_gameasset.mat
+  artifactKey: Guid(438b45e89f3ce2d4b967790dfd5b22fc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.7_gameasset.mat using Guid(438b45e89f3ce2d4b967790dfd5b22fc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f6163bd86349ef0f266cd5e563d4ed8b') in 0.0244283 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Modular Go-kart 1/textures/Cylinder.002_gameasset.mat
+  artifactKey: Guid(f4cfa49f4620c914dbfb780a1296a763) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/Cylinder.002_gameasset.mat using Guid(f4cfa49f4620c914dbfb780a1296a763) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '66c67c93687acfc913823ff6c71cc7c5') in 0.029403 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.10_gameasset_Normal.png
+  artifactKey: Guid(384b9677d9e26d944920963908eb423c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.10_gameasset_Normal.png using Guid(384b9677d9e26d944920963908eb423c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd6bc0ff464ce0054dc0127c41e715a72') in 0.0169793 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/TutorialInfo/Layout.wlt
+  artifactKey: Guid(eabc9546105bf4accac1fd62a63e88e6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TutorialInfo/Layout.wlt using Guid(eabc9546105bf4accac1fd62a63e88e6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f24d17afdca5db6bb41a835ba6461b50') in 0.0096577 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.4_gameasset.mat
+  artifactKey: Guid(bf7e2102d9c3fdf4f8979c71e723f887) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.4_gameasset.mat using Guid(bf7e2102d9c3fdf4f8979c71e723f887) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5ec8ef2060b1e5400af65ce07e9c1f72') in 0.0241444 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.7_gameasset.mat
+  artifactKey: Guid(e1275d15058f4654dac114497effe670) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.7_gameasset.mat using Guid(e1275d15058f4654dac114497effe670) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a55050d19cb13ef83c9b15d2b802af43') in 0.0593999 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.9_gameasset_BaseColor.png
+  artifactKey: Guid(cb06654994bbab64eabe646b8356aeaa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.9_gameasset_BaseColor.png using Guid(cb06654994bbab64eabe646b8356aeaa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd2d306e28ba88342496f9f2db10b08f3') in 0.0159426 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.11_gameasset_BaseColor.png
+  artifactKey: Guid(9f95f3812b40fdb46884617f7433c47c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.11_gameasset_BaseColor.png using Guid(9f95f3812b40fdb46884617f7433c47c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ed75cf63fa4c0c185b79b9f20ed7946c') in 0.0165361 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Scripts/Group 9/SimplyPhysicsEngine.cs
+  artifactKey: Guid(9ebabe87620a95347a56f34fc79f5569) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Group 9/SimplyPhysicsEngine.cs using Guid(9ebabe87620a95347a56f34fc79f5569) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cfa9e2fe748e098ca71aeb121dcf459e') in 0.009883 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Modular Go-kart 1/textures/Cylinder.001_gameasset.mat
+  artifactKey: Guid(b6cbaf6afed35b04b8af8350a04fd090) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/Cylinder.001_gameasset.mat using Guid(b6cbaf6afed35b04b8af8350a04fd090) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '73dd1101727092d7bb8d8a79dbdcbdc4') in 0.0269727 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Settings/Mobile_RPAsset.asset
+  artifactKey: Guid(5e6cbd92db86f4b18aec3ed561671858) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/Mobile_RPAsset.asset using Guid(5e6cbd92db86f4b18aec3ed561671858) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '58278d12d9ad70412bf61c776f6a0c28') in 0.0696135 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.9_gameasset_Normal.png
+  artifactKey: Guid(304c7dbe12fbbb849a210adfecced6cc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.9_gameasset_Normal.png using Guid(304c7dbe12fbbb849a210adfecced6cc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0d5f498aebed1e9cd3498026c79e0c11') in 0.0177204 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.1_gameasset_BaseColor.png
+  artifactKey: Guid(b3fa0c7bc55360d45a709532de79662b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.1_gameasset_BaseColor.png using Guid(b3fa0c7bc55360d45a709532de79662b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '941d2049eb8f4acb916a6d3c6fd8fbf9') in 0.0164803 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Scripts/Gilder.cs
+  artifactKey: Guid(76f2d2368a272d5458880786ad0054d0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Gilder.cs using Guid(76f2d2368a272d5458880786ad0054d0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '006b31a1ef919e847c985473ae883cd6') in 0.0126474 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Modular Go-kart 1/textures/Cylinder.001_gameasset_Normal.png
+  artifactKey: Guid(eb9ce0573f42c4e44a8b1e0bd2803b31) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/Cylinder.001_gameasset_Normal.png using Guid(eb9ce0573f42c4e44a8b1e0bd2803b31) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '27f60d42650d0d1fd5264f548fbf6e99') in 0.0309717 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.1_gameasset.mat
+  artifactKey: Guid(e4dd5550367503945b739179742fb090) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.1_gameasset.mat using Guid(e4dd5550367503945b739179742fb090) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'acccfd45b19f977d8ac49074bfb600c8') in 0.0238028 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Scripts/Group 9/TraectoryRenderer.cs
+  artifactKey: Guid(3c0c0423e31d4c24d855b64caec2f74c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Group 9/TraectoryRenderer.cs using Guid(3c0c0423e31d4c24d855b64caec2f74c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a796262cc9d9c9d466b25668f8cbe12c') in 0.0115012 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.24 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6099 unused Assets / (6.5 MB). Loaded Objects now: 6799.
+Memory consumption went from 149.1 MB to 142.6 MB.
+Total: 10.203800 ms (FindLiveObjects: 0.797200 ms CreateObjectMapping: 1.220200 ms MarkObjects: 4.733200 ms  DeleteObjects: 3.452500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.957 seconds
+Refreshing native plugins compatible for Editor in 2.16 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.743 seconds
+Domain Reload Profiling: 1677ms
+	BeginReloadAssembly (303ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (71ms)
+	RebuildCommonClasses (37ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (51ms)
+	LoadAllAssembliesAndSetupDomain (530ms)
+		LoadAssemblies (483ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (208ms)
+			TypeCache.Refresh (13ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (180ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (744ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (544ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (125ms)
+			ProcessInitializeOnLoadAttributes (317ms)
+			ProcessInitializeOnLoadMethodAttributes (52ms)
+			AfterProcessingInitializeOnLoad (28ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (16ms)
+Refreshing native plugins compatible for Editor in 2.21 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6104 unused Assets / (6.5 MB). Loaded Objects now: 6802.
+Memory consumption went from 148.8 MB to 142.2 MB.
+Total: 8.622400 ms (FindLiveObjects: 0.687400 ms CreateObjectMapping: 1.047700 ms MarkObjects: 3.943700 ms  DeleteObjects: 2.942500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.32 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6097 unused Assets / (6.4 MB). Loaded Objects now: 6802.
+Memory consumption went from 148.9 MB to 142.5 MB.
+Total: 9.860200 ms (FindLiveObjects: 0.780000 ms CreateObjectMapping: 1.280300 ms MarkObjects: 4.067900 ms  DeleteObjects: 3.731000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.948 seconds
+Refreshing native plugins compatible for Editor in 2.14 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.740 seconds
+Domain Reload Profiling: 1663ms
+	BeginReloadAssembly (298ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (52ms)
+	RebuildCommonClasses (53ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (61ms)
+	LoadAllAssembliesAndSetupDomain (494ms)
+		LoadAssemblies (483ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (178ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (149ms)
+			ResolveRequiredComponents (15ms)
+	FinalizeReload (740ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (545ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (16ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (140ms)
+			ProcessInitializeOnLoadAttributes (304ms)
+			ProcessInitializeOnLoadMethodAttributes (54ms)
+			AfterProcessingInitializeOnLoad (26ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Refreshing native plugins compatible for Editor in 2.29 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6104 unused Assets / (6.6 MB). Loaded Objects now: 6805.
+Memory consumption went from 148.7 MB to 142.1 MB.
+Total: 11.799100 ms (FindLiveObjects: 0.753200 ms CreateObjectMapping: 1.253700 ms MarkObjects: 6.174800 ms  DeleteObjects: 3.616400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 3.19 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6097 unused Assets / (3.4 MB). Loaded Objects now: 6805.
+Memory consumption went from 148.9 MB to 145.5 MB.
+Total: 23.189600 ms (FindLiveObjects: 0.678700 ms CreateObjectMapping: 1.056500 ms MarkObjects: 16.666200 ms  DeleteObjects: 4.787300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.959 seconds
+Refreshing native plugins compatible for Editor in 2.26 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.723 seconds
+Domain Reload Profiling: 1659ms
+	BeginReloadAssembly (294ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (42ms)
+	RebuildCommonClasses (44ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (58ms)
+	LoadAllAssembliesAndSetupDomain (527ms)
+		LoadAssemblies (516ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (188ms)
+			TypeCache.Refresh (13ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (161ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (723ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (534ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (16ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (129ms)
+			ProcessInitializeOnLoadAttributes (306ms)
+			ProcessInitializeOnLoadMethodAttributes (51ms)
+			AfterProcessingInitializeOnLoad (27ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Refreshing native plugins compatible for Editor in 2.46 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6104 unused Assets / (6.6 MB). Loaded Objects now: 6808.
+Memory consumption went from 148.8 MB to 142.2 MB.
+Total: 9.232400 ms (FindLiveObjects: 0.731600 ms CreateObjectMapping: 0.998000 ms MarkObjects: 4.210100 ms  DeleteObjects: 3.291900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.84 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6097 unused Assets / (6.6 MB). Loaded Objects now: 6808.
+Memory consumption went from 148.9 MB to 142.4 MB.
+Total: 11.142000 ms (FindLiveObjects: 0.828600 ms CreateObjectMapping: 1.495500 ms MarkObjects: 4.672900 ms  DeleteObjects: 4.143900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.901 seconds
+Refreshing native plugins compatible for Editor in 3.02 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.787 seconds
+Domain Reload Profiling: 1666ms
+	BeginReloadAssembly (274ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (44ms)
+	RebuildCommonClasses (41ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (50ms)
+	LoadAllAssembliesAndSetupDomain (501ms)
+		LoadAssemblies (470ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (184ms)
+			TypeCache.Refresh (14ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (157ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (787ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (547ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (16ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (127ms)
+			ProcessInitializeOnLoadAttributes (318ms)
+			ProcessInitializeOnLoadMethodAttributes (52ms)
+			AfterProcessingInitializeOnLoad (30ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (15ms)
+Refreshing native plugins compatible for Editor in 2.29 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6104 unused Assets / (6.5 MB). Loaded Objects now: 6811.
+Memory consumption went from 148.8 MB to 142.3 MB.
+Total: 9.190700 ms (FindLiveObjects: 0.683300 ms CreateObjectMapping: 1.003500 ms MarkObjects: 4.270400 ms  DeleteObjects: 3.232900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
